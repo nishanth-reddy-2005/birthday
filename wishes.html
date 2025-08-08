@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wishes - Happy Birthday Sister! 🎁</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="wishes-page">
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="top-nav">
+            <a href="index.html" class="back-button">
+                <span class="arrow-back">←</span>
+                <span>Back to Home</span>
+            </a>
+        </nav>
+
+        <!-- Background Elements -->
+        <div class="background-elements">
+            <div class="sparkle sparkle-1">✨</div>
+            <div class="sparkle sparkle-2">⭐</div>
+            <div class="sparkle sparkle-3">✨</div>
+            <div class="sparkle sparkle-4">⭐</div>
+            <div class="sparkle sparkle-5">✨</div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="wishes-content">
+            <header class="wishes-header">
+                <h1 class="wishes-title">Special Birthday Wishes</h1>
+                <p class="wishes-subtitle">For the most amazing sister in the world! 💕</p>
+            </header>
+
+            <!-- Interactive Birthday Cake Section -->
+            <section class="interactive-cake-section">
+                <div class="cake-container">
+                    <div class="birthday-cake-interactive">
+                        <div class="cake-base"></div>
+                        <div class="cake-middle"></div>
+                        <div class="cake-top"></div>
+                        
+                        <!-- Candles -->
+                        <div class="candles">
+                            <div class="candle candle-1" data-candle="1">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                            </div>
+                            <div class="candle candle-2" data-candle="2">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                            </div>
+                            <div class="candle candle-3" data-candle="3">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                            </div>
+                            <div class="candle candle-4" data-candle="4">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                            </div>
+                            <div class="candle candle-5" data-candle="5">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="cake-instruction">Click on the candles to blow them out! 🕯️</p>
+                </div>
+            </section>
+
+            <!-- Birthday Messages -->
+            <section class="birthday-messages">
+                <div class="message-card" data-message="1">
+                    <div class="message-icon">🎈</div>
+                    <h3>Another Year of Awesome!</h3>
+                    <p>You bring so much joy and laughter into our lives. Here's to another year of amazing adventures and beautiful memories together!</p>
+                    <div class="message-reveal">Click to reveal more! ✨</div>
+                </div>
+
+                <div class="message-card" data-message="2">
+                    <div class="message-icon">🌟</div>
+                    <h3>You're Simply Amazing!</h3>
+                    <p>Your kindness, strength, and beautiful spirit inspire everyone around you. May this new year bring you all the happiness you deserve!</p>
+                    <div class="message-reveal">Click to reveal more! ✨</div>
+                </div>
+
+                <div class="message-card" data-message="3">
+                    <div class="message-icon">💝</div>
+                    <h3>Grateful for You!</h3>
+                    <p>Having you as a sister is one of life's greatest gifts. Thank you for being such an incredible person and for all the love you share!</p>
+                    <div class="message-reveal">Click to reveal more! ✨</div>
+                </div>
+            </section>
+
+            <!-- Photo Gallery Section -->
+            <section class="photo-gallery">
+                <h2 class="gallery-title">Beautiful Memories 📸</h2>
+                <div class="gallery-grid">
+                    <div class="photo-placeholder photo-1">
+                        <div class="photo-content">
+                            <span class="photo-icon">📷</span>
+                            <p>Your favorite memory here!</p>
+                        </div>
+                    </div>
+                    <div class="photo-placeholder photo-2">
+                        <div class="photo-content">
+                            <span class="photo-icon">🌸</span>
+                            <p>Beautiful moments together</p>
+                        </div>
+                    </div>
+                    <div class="photo-placeholder photo-3">
+                        <div class="photo-content">
+                            <span class="photo-icon">🎊</span>
+                            <p>Celebration memories</p>
+                        </div>
+                    </div>
+                    <div class="photo-placeholder photo-4">
+                        <div class="photo-content">
+                            <span class="photo-icon">💕</span>
+                            <p>Sisterly love</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Birthday Countdown -->
+            <section class="countdown-section">
+                <div class="countdown-card">
+                    <h3>Next Birthday Countdown</h3>
+                    <div class="countdown-display" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">000</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Floating Elements -->
+        <div class="floating-balloons">
+            <img src="assets/pink_balloons.jpg" alt="Pink Balloons" class="floating-balloon balloon-float-1">
+        </div>
+    </div>
+
+    <script src="wishes.js"></script>
+</body>
+</html>
+
